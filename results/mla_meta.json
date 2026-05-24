@@ -1,0 +1,8 @@
+{
+  "baseline_final_loss": 6.023439407348633,
+  "mla_final_loss": 6.122088432312012,
+  "kv_cache_compression_ratio": 4.0,
+  "params_m": 9.61344,
+  "standard_kv_mb": 12.582912,
+  "mla_kv_mb": 3.145728
+}
