@@ -32,6 +32,14 @@
 - KV cache 压缩比：**4.0x**（12.6MB → 3.1MB）
 - 保持相近 loss（baseline 5.88 vs MLA 5.86）
 
+### 4. Stanford CS336 对齐训练（SFT + GRPO + DPO）
+
+完整实验报告见 [cs336-alignment/README.md](cs336-alignment/README.md)，图表在 `cs336-alignment/fig/`。核心结果：
+
+- Qwen2.5-Math-1.5B 上实现 SFT → Expert Iteration（STaR）→ GRPO/DPO 完整对齐流程
+- GSM8K 零样本约 2% → SFT 后答案奖励 43%（格式奖励 0.98）
+- GRPO 仅用 640 个新样本即达约 40% 答案正确率，与 7000+ 条全量 SFT 效果相当
+
 ## 项目结构
 
 ```
@@ -44,6 +52,7 @@
 │   └── visualize.py     # 可视化
 ├── results/             # 实验数据 & 图表
 ├── model_minimind.py    # 修改后的模型（含消融配置开关）
+├── cs336-alignment/     # Stanford CS336 对齐训练实验报告与图表
 └── README.md
 ```
 
